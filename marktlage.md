@@ -1,17 +1,17 @@
-Stand: 2026-12-18
+Stand: 2026-12-25
 
-**EZB erhöht zum dritten Mal, die Börsen bleiben nervös.** Die EZB hat am 17.12. den Einlagensatz um 0,25 Punkte auf 2,75 % angehoben (gültig ab 23.12.), die dritte Erhöhung 2026 nach Juni und September. Auf weitere Schritte legt sie sich nicht fest. Sie rechnet für 2026 und 2027 mit 3,1 % Inflation und sieht das Ziel von 2 % erst 2029 wieder erreicht. Die Fed hatte am 9.12. auf 4,00 bis 4,25 % erhöht, im Median erwarten ihre Mitglieder Ende 2027 einen Leitzins von 4,6 %.
+**Zinserhöhungen werden eingepreist, die Börsen erholen sich zu Weihnachten.** Die EZB hat am 17.12. den Einlagensatz auf 2,75 % angehoben (gültig seit 23.12.), die Fed am 9.12. auf 4,00 bis 4,25 %. Für die Fed-Sitzung am 27.1.2027 preist der Terminmarkt laut CME FedWatch mit rund 85 % eine weitere Erhöhung ein. Im Median der Fed-Projektionen sind für 2027 zwei bis drei Schritte vorgesehen.
 
-**Inflation.** USA im November 3,7 %, Kernrate 2,9 %. Euroraum 3,7 % (Oktober 4,0 %), Kernrate 2,4 %, Deutschland 2,6 %. Weil der Tankrabatt Ende Dezember ausläuft, rechnen Ökonomen Anfang 2027 wieder mit höheren Raten.
+**Inflation.** USA: Der PCE-Preisindex stieg im November um 3,8 % zum Vorjahr (Erwartung 3,7 %), die Kernrate lag bei 3,4 % nach 3,3 % im Oktober. Das US-Wachstum im dritten Quartal wurde mit 4,3 % (annualisiert) bestätigt. Euroraum 3,7 % im November, Deutschland 2,6 %. Neue Zahlen dafür liegen erst im Januar vor.
 
-**Aktien.** Am 15.12. fiel der S&P 500 um 1,3 % auf 6.893 Punkte, der Dow Jones um 1,6 % auf 47.714. Am 16.12. folgte der größte Tagesgewinn seit Ende November: S&P 500 plus 1,2 % auf 6.974, Nasdaq Composite plus 1,5 % auf 23.449, Dow plus 0,4 % auf 47.916. Getragen wurde die Erholung von KI-Werten wie Micron und Nvidia. Der S&P 500 liegt damit gut 10 % unter seinem Rekord (Umrechnung). Der DAX rutschte am 16.12. unter 25.000 Punkte und legte nach dem EZB-Beschluss am 17.12. zeitweise um gut 1 % auf rund 25.140 zu. Sein Rekord liegt knapp über 27.000 Punkten.
+**Aktien.** Am 23.12. schloss der S&P 500 mit plus 0,8 % bei 7.378 Punkten, der Dow Jones mit plus 0,7 % bei 50.106 und der Nasdaq Composite mit plus 1,1 % bei 25.029. Seit dem 16.12. hat der S&P 500 damit rund 5,8 % zugelegt (Umrechnung). Auslöser waren Erholungen bei Chipwerten wie Nvidia nach Verlusten am Vortag, sinkende Ölpreise und die Verlängerung der US-chinesischen Handelswaffenruhe bis 10.7. Der DAX schloss am 23.12. mit plus 1,4 % bei 26.306 Punkten, rund 700 Punkte unter dem Rekord vom 12.11. Am 24.12. und an den Feiertagen ruht der Handel in Frankfurt.
 
-**Anleihen.** Zehnjährige Bundesanleihen rentieren bei rund 3,1 %. Zehnjährige US-Staatsanleihen schlossen am 15.12. bei 4,84 % und damit unter den rund 5,0 % der Vorwochen.
+**Anleihen.** Zehnjährige US-Staatsanleihen rentieren bei rund 5,0 % (am 16.12. waren es 4,84 %). Zehnjährige Bundesanleihen lagen am 21.12. bei 3,20 % nach 3,10 % am 15.12.
 
-**Gold.** Rund 3.690 US-Dollar je Unze am 16.12., umgerechnet grob 110 € je Gramm (Umrechnung). Der starke Dollar und die Zinserhöhungen belasten das zinslose Metall. Vom Rekord im Januar (Schlusskurs rund 5.420 Dollar) ist es weit entfernt.
+**Gold.** Rund 3.600 US-Dollar je Unze am 23.12., grob 108 € je Gramm bei einem Kurs von rund 1,07 Dollar je Euro (Umrechnung). Hohe Renditen und ein starker Dollar belasten das zinslose Metall, es steuert auf sein schwächstes Jahr seit 2013 zu.
 
 **Was das für dich heißt**
-- Tages- und Festgeld profitieren vom EZB-Schritt. Viele Anbieter geben ihn weiter, manche bei Bestandskunden erst mit Verzögerung. Bei auslaufenden Festgeldern lohnt sich ein Blick auf die aktuellen Angebote.
-- Die Anleihenanteile von Mischfonds bleiben bei diesen Renditen unter Druck, falls sie weiter steigen.
-- Aktien schwanken derzeit stark bei Zins- und KI-Nachrichten. Die Aktienquote begrenzt den möglichen Schaden. Die Depotwerte in der App spiegeln die Kurse erst nach einer Aktualisierung.
-- Nächste Termine: 23.12. neue EZB-Sätze in Kraft sowie US-Preisdaten und BIP, im Januar die nächste Fed-Sitzung (der Markt preist laut Berichten eine weitere Erhöhung weitgehend ein), am 4.2.2027 die nächste EZB-Sitzung.
+- Tages- und Festgeld profitieren von der EZB-Erhöhung. Viele Anbieter geben sie weiter, bei Bestandskunden mitunter mit Verzögerung. Bei auslaufenden Festgeldern lohnt sich ein Blick auf aktuelle Angebote.
+- Die Anleihenanteile von Mischfonds bleiben unter Druck, solange die Renditen hoch sind oder weiter steigen.
+- Aktien erholen sich, bleiben aber empfindlich gegenüber Zins- und Technologienachrichten. Die Aktienquote begrenzt den möglichen Schaden. Die Depotwerte in der App spiegeln die Kurse erst nach einer Aktualisierung.
+- Nächste Termine: 28.12. Handel in Frankfurt wieder offen, 27.1.2027 Fed-Sitzung, 28.1. US-PCE für Dezember und BIP-Schätzung zum vierten Quartal, 4.2. EZB-Sitzung.
